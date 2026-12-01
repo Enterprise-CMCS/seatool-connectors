@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 5714,
+  "laborHours": 5803,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -54,8 +54,8 @@
   "partners": [],
   "date": {
     "created": "2022-09-16T18:48:38Z",
-    "lastModified": "2026-07-16T22:12:59Z",
-    "metadataLastUpdated": "2026-11-01T00:37:36.625Z"
+    "lastModified": "2026-11-02T22:23:35Z",
+    "metadataLastUpdated": "2026-12-01T00:44:24.662Z"
   },
   "tags": [
     "cms",
